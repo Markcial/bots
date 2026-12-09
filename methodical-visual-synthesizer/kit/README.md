@@ -15,6 +15,7 @@ Run all commands from the kit folder (the workspace path saved in your memory no
 | Layout check of a video, no render | `node scripts/make.mjs configs/<name>.json --stills` | `work/<slug>/stills/scene-NN.png` |
 | Make a 16:9 video | `node scripts/make.mjs configs/<name>.json` | `out/<slug>.mp4` |
 | Make a video with silent narration | add `--engine=none` | captions still show |
+| Extract the design of a public site (colours, fonts, logo, contrast, screenshots) | `node scripts/extract-site.mjs <url>` | out/extract/<site>/ with EXTRACT.md, extract.json, brand.draft.json, contact-sheet.png. Respects robots.txt, stops on blocks |
 | Check the brand book and configs | `node scripts/brand-check.mjs` (or `... brand/<slug>/brand.json configs/<name>.json`) | contrast of palette pairs, font licences, change log, configs that drift from the book |
 | Measure a finished video | `node scripts/qa.mjs out/<slug>.mp4` | size, fps, duration, LUFS, true peak (exit 1 on a hard miss) |
 | Make an avatar set | `node scripts/still.mjs --out=out/<name> --motif=ring --glow="#FF5FA8" ...` | `out/<name>-{1024,512,256,128,48,32}.png`, `-check32.png`, `-sheet.png` |

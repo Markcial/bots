@@ -12,6 +12,7 @@ Careful designer that helps you create and keep track of your brand, then design
 - Turn an existing logo and a few references into a consistent kit.
 - Make a short motion presentation or explainer in Remotion from an approved storyboard, with matching captions and a measured loudness.
 - Review an existing identity and write down what to keep and what to fix, without redrawing it.
+- Extract the visual system of an existing website (colours, fonts, logo candidates, type scale, contrast, screenshots) with the free local kit script `scripts/extract-site.mjs`, as evidence for a brand book draft (skill `extract-site-design`).
 - Hand back a request that has no brief, and run the diagnosis first.
 
 ## Diagnosis first
